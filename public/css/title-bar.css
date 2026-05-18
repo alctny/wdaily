@@ -1,0 +1,65 @@
+.title-bar {
+  display: flex;
+  height: 25px;
+  background-color: gray;
+  justify-content: space-between;
+}
+
+/* Title bar left side */
+.title-bar-left {
+  display: flex;
+  margin-left: 15px;
+  align-items: center;
+}
+
+.view-mode > * {
+  display: none;
+  margin-left: 5px;
+}
+
+.view-mode[view-mode="day"] .view-day,
+.view-mode[view-mode="month"] .view-month,
+.view-mode[view-mode="year"] .view-year {
+  display: block;
+}
+
+/* ------------------------------------------------ */
+/* --------------- Title bar center ---------------*/
+/* ------------------------------------------------ */
+
+.title-bar-center {
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+  width: auto;
+}
+
+.title-bar-center > i {
+  margin: 0 5px;
+}
+
+/* Title bar right side */
+.title-bar-right {
+  display: flex;
+  margin-right: 15px;
+  align-items: center;
+}
+
+.title-bar-right > li {
+  margin-right: 5px;
+  position: relative;
+}
+
+li.more > ul {
+  display: none;
+  position: absolute;
+  top: 20px;
+  left: -15px;
+  background-color: gray;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  padding: 4px 15px;
+}
+
+li.more:hover > ul {
+  display: block;
+}

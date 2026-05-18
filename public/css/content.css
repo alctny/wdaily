@@ -1,0 +1,20 @@
+main {
+  margin: 4px 4px 4px 4px;
+  border: 2px solid black;
+  width: 100%;
+  height: 100%;
+}
+
+
+.task-day {
+  display: flex;
+  gap: 4px;
+  /* justify-content: space-between; */
+}
+
+.task-day ui {
+  float: 1;
+  border: 2px solid black;
+  padding: 4px;
+  width: 50%;
+}

@@ -1,0 +1,42 @@
+/* Nerd Fonts */
+@import "https://www.nerdfonts.com/assets/css/webfont.css";
+
+.nf {
+  display: flex;      
+  gap: 8px;           
+}
+
+/* 全局清除内外边距 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* 避免内边距撑大盒模型 */
+}
+
+/* 清除列表默认圆点 */
+li {
+  list-style: none;
+}
+
+/* 清除链接默认下划线与颜色 */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* 清除图片默认边框，避免对齐产生间隙 */
+img {
+  border: none;
+  vertical-align: middle;
+}
+
+/* 清除标题标签的默认加粗和字号（统一由后续代码控制） */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: normal;
+  font-size: 100%;
+}
